@@ -1,14 +1,17 @@
 package mergetriplets
 
 // Merge Triplets to Form Target Triplet [Medium]
-// https://neetcode.io/problems
+// https://neetcode.io/problems/merge-triplets-to-form-target
 //
-// Approach:
-// TODO
+// You are given a 2D array of triplets, where triplets[i] = [ai, bi, ci]
+// and an integer array target = [x, y, z]. By choosing pairs of triplets
+// and updating with their max values, determine if it is possible to
+// obtain the target triplet.
 //
-// Time:  O(?)
-// Space: O(?)
+// Recommended Time:  O(n)
+// Recommended Space: O(1)
 
-func mergetripletsSolution() {
+func mergeTriplets(triplets [][]int, target []int) bool {
 	// TODO: implement
+	return false
 }

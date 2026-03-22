@@ -1,14 +1,17 @@
 package regexmatching
 
 // Regular Expression Matching [Hard]
-// https://neetcode.io/problems
+// https://neetcode.io/problems/regular-expression-matching
 //
-// Approach:
-// TODO
+// Given an input string s and a pattern p, implement regular expression
+// matching with support for '.' (matches any single character) and '*'
+// (matches zero or more of the preceding element). The matching should
+// cover the entire input string.
 //
-// Time:  O(?)
-// Space: O(?)
+// Recommended Time:  O(m * n)
+// Recommended Space: O(m * n)
 
-func regexmatchingSolution() {
+func isMatch(s string, p string) bool {
 	// TODO: implement
+	return false
 }

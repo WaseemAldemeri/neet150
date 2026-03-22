@@ -1,14 +1,21 @@
 package inverttree
 
 // Invert Binary Tree [Easy]
-// https://neetcode.io/problems
+// https://neetcode.io/problems/invert-a-binary-tree
 //
-// Approach:
-// TODO
+// Given the root of a binary tree, invert the tree and return its root.
+// Inverting means swapping every left and right child.
 //
-// Time:  O(?)
-// Space: O(?)
+// Recommended Time:  O(n)
+// Recommended Space: O(n)
 
-func inverttreeSolution() {
+type TreeNode struct {
+	Val   int
+	Left  *TreeNode
+	Right *TreeNode
+}
+
+func invertTree(root *TreeNode) *TreeNode {
 	// TODO: implement
+	return nil
 }

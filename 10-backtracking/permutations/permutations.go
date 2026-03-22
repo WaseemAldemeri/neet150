@@ -1,14 +1,15 @@
 package permutations
 
 // Permutations [Medium]
-// https://neetcode.io/problems
+// https://neetcode.io/problems/permutations
 //
-// Approach:
-// TODO
+// Given an array nums of distinct integers, return all the possible
+// permutations. You can return the answer in any order.
 //
-// Time:  O(?)
-// Space: O(?)
+// Recommended Time:  O(n! * n)
+// Recommended Space: O(n)
 
-func permutationsSolution() {
+func permute(nums []int) [][]int {
 	// TODO: implement
+	return nil
 }

@@ -1,14 +1,16 @@
 package happynumber
 
 // Happy Number [Easy]
-// https://neetcode.io/problems
+// https://neetcode.io/problems/non-cyclical-number
 //
-// Approach:
-// TODO
+// Write an algorithm to determine if a number n is happy. A happy number
+// is a number where the sum of the squares of its digits eventually
+// reaches 1. If it loops endlessly in a cycle, it is not happy.
 //
-// Time:  O(?)
-// Space: O(?)
+// Recommended Time:  O(log n)
+// Recommended Space: O(1)
 
-func happynumberSolution() {
+func isHappy(n int) bool {
 	// TODO: implement
+	return false
 }

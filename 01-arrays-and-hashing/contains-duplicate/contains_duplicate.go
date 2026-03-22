@@ -1,14 +1,15 @@
 package containsduplicate
 
 // Contains Duplicate [Easy]
-// https://neetcode.io/problems
+// https://neetcode.io/problems/duplicate-integer
 //
-// Approach:
-// TODO
+// Given an integer array nums, return true if any value appears
+// more than once in the array, otherwise return false.
 //
-// Time:  O(?)
-// Space: O(?)
+// Recommended Time:  O(n)
+// Recommended Space: O(n)
 
-func containsduplicateSolution() {
+func containsDuplicate(nums []int) bool {
 	// TODO: implement
+	return false
 }

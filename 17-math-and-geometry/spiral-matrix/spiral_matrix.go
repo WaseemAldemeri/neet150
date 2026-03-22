@@ -1,14 +1,14 @@
 package spiralmatrix
 
 // Spiral Matrix [Medium]
-// https://neetcode.io/problems
+// https://neetcode.io/problems/spiral-matrix
 //
-// Approach:
-// TODO
+// Given an m x n matrix, return all elements of the matrix in spiral order.
 //
-// Time:  O(?)
-// Space: O(?)
+// Recommended Time:  O(m * n)
+// Recommended Space: O(1)
 
-func spiralmatrixSolution() {
+func spiralOrder(matrix [][]int) []int {
 	// TODO: implement
+	return nil
 }

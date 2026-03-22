@@ -1,14 +1,15 @@
 package nonoverlapping
 
 // Non-overlapping Intervals [Medium]
-// https://neetcode.io/problems
+// https://neetcode.io/problems/non-overlapping-intervals
 //
-// Approach:
-// TODO
+// Given an array of intervals, return the minimum number of intervals
+// you need to remove to make the rest of the intervals non-overlapping.
 //
-// Time:  O(?)
-// Space: O(?)
+// Recommended Time:  O(n log n)
+// Recommended Space: O(1)
 
-func nonoverlappingSolution() {
+func eraseOverlapIntervals(intervals [][]int) int {
 	// TODO: implement
+	return 0
 }

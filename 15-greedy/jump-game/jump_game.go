@@ -1,14 +1,16 @@
 package jumpgame
 
 // Jump Game [Medium]
-// https://neetcode.io/problems
+// https://neetcode.io/problems/jump-game
 //
-// Approach:
-// TODO
+// You are given an integer array nums. You are initially at the first index.
+// Each element represents your maximum jump length at that position. Return
+// true if you can reach the last index.
 //
-// Time:  O(?)
-// Space: O(?)
+// Recommended Time:  O(n)
+// Recommended Space: O(1)
 
-func jumpgameSolution() {
+func canJump(nums []int) bool {
 	// TODO: implement
+	return false
 }

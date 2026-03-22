@@ -1,14 +1,14 @@
 package longestpalindrome
 
 // Longest Palindromic Substring [Medium]
-// https://neetcode.io/problems
+// https://neetcode.io/problems/longest-palindromic-substring
 //
-// Approach:
-// TODO
+// Given a string s, return the longest palindromic substring in s.
 //
-// Time:  O(?)
-// Space: O(?)
+// Recommended Time:  O(n^2)
+// Recommended Space: O(1)
 
-func longestpalindromeSolution() {
+func longestPalindrome(s string) string {
 	// TODO: implement
+	return ""
 }

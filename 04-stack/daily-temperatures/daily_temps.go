@@ -1,14 +1,17 @@
 package dailytemps
 
 // Daily Temperatures [Medium]
-// https://neetcode.io/problems
+// https://neetcode.io/problems/daily-temperatures
 //
-// Approach:
-// TODO
+// Given an array of integers temperatures representing daily temperatures,
+// return an array answer such that answer[i] is the number of days you have
+// to wait after the ith day to get a warmer temperature. If there is no
+// future day for which this is possible, keep answer[i] == 0.
 //
-// Time:  O(?)
-// Space: O(?)
+// Recommended Time:  O(n)
+// Recommended Space: O(n)
 
-func dailytempsSolution() {
+func dailyTemperatures(temperatures []int) []int {
 	// TODO: implement
+	return nil
 }

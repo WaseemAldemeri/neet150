@@ -1,14 +1,15 @@
 package generateparens
 
 // Generate Parentheses [Medium]
-// https://neetcode.io/problems
+// https://neetcode.io/problems/generate-parentheses
 //
-// Approach:
-// TODO
+// Given n pairs of parentheses, write a function to generate all
+// combinations of well-formed parentheses.
 //
-// Time:  O(?)
-// Space: O(?)
+// Recommended Time:  O(4^n / sqrt(n))
+// Recommended Space: O(n)
 
-func generateparensSolution() {
+func generateParenthesis(n int) []string {
 	// TODO: implement
+	return nil
 }

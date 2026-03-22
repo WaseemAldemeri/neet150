@@ -1,14 +1,22 @@
 package subtree
 
 // Subtree of Another Tree [Easy]
-// https://neetcode.io/problems
+// https://neetcode.io/problems/subtree-of-a-binary-tree
 //
-// Approach:
-// TODO
+// Given the roots of two binary trees root and subRoot, return true if there
+// is a subtree of root with the same structure and node values of subRoot,
+// and false otherwise.
 //
-// Time:  O(?)
-// Space: O(?)
+// Recommended Time:  O(m * n)
+// Recommended Space: O(m + n)
 
-func subtreeSolution() {
+type TreeNode struct {
+	Val   int
+	Left  *TreeNode
+	Right *TreeNode
+}
+
+func isSubtree(root *TreeNode, subRoot *TreeNode) bool {
 	// TODO: implement
+	return false
 }

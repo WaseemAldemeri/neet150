@@ -1,14 +1,17 @@
 package handstraights
 
 // Hand of Straights [Medium]
-// https://neetcode.io/problems
+// https://neetcode.io/problems/hand-of-straights
 //
-// Approach:
-// TODO
+// Alice has some number of cards given as an integer array hand. She wants
+// to rearrange the cards into groups where each group is of size groupSize
+// and consists of groupSize consecutive cards. Return true if she can, or
+// false otherwise.
 //
-// Time:  O(?)
-// Space: O(?)
+// Recommended Time:  O(n log n)
+// Recommended Space: O(n)
 
-func handstraightsSolution() {
+func isNStraightHand(hand []int, groupSize int) bool {
 	// TODO: implement
+	return false
 }

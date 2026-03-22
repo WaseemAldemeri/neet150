@@ -1,14 +1,16 @@
 package maxsubarray
 
 // Maximum Subarray [Medium]
-// https://neetcode.io/problems
+// https://neetcode.io/problems/maximum-subarray
 //
-// Approach:
-// TODO
+// Given an integer array nums, find the subarray with the largest sum,
+// and return its sum. A subarray is a contiguous non-empty sequence
+// of elements.
 //
-// Time:  O(?)
-// Space: O(?)
+// Recommended Time:  O(n)
+// Recommended Space: O(1)
 
-func maxsubarraySolution() {
+func maxSubArray(nums []int) int {
 	// TODO: implement
+	return 0
 }

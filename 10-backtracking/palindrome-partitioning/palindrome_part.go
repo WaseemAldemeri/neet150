@@ -1,14 +1,15 @@
 package palindromepart
 
 // Palindrome Partitioning [Medium]
-// https://neetcode.io/problems
+// https://neetcode.io/problems/palindrome-partitioning
 //
-// Approach:
-// TODO
+// Given a string s, partition s such that every substring of the partition
+// is a palindrome. Return all possible palindrome partitionings of s.
 //
-// Time:  O(?)
-// Space: O(?)
+// Recommended Time:  O(n * 2^n)
+// Recommended Space: O(n)
 
-func palindromepartSolution() {
+func partition(s string) [][]string {
 	// TODO: implement
+	return nil
 }

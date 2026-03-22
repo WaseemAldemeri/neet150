@@ -1,14 +1,14 @@
 package reversebits
 
 // Reverse Bits [Easy]
-// https://neetcode.io/problems
+// https://neetcode.io/problems/reverse-bits
 //
-// Approach:
-// TODO
+// Reverse the bits of a given 32 bits unsigned integer.
 //
-// Time:  O(?)
-// Space: O(?)
+// Recommended Time:  O(1)
+// Recommended Space: O(1)
 
-func reversebitsSolution() {
+func reverseBits(num uint32) uint32 {
 	// TODO: implement
+	return 0
 }

@@ -1,14 +1,17 @@
 package combinationsumii
 
 // Combination Sum II [Medium]
-// https://neetcode.io/problems
+// https://neetcode.io/problems/combination-target-sum-ii
 //
-// Approach:
-// TODO
+// Given an array of integers candidates and a target integer target, return
+// all unique combinations where the candidate numbers sum to target. Each
+// number may only be used once. The solution set must not contain duplicate
+// combinations.
 //
-// Time:  O(?)
-// Space: O(?)
+// Recommended Time:  O(2^n)
+// Recommended Space: O(n)
 
-func combinationsumiiSolution() {
+func combinationSum2(candidates []int, target int) [][]int {
 	// TODO: implement
+	return nil
 }

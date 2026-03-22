@@ -1,14 +1,16 @@
 package coinchange
 
 // Coin Change [Medium]
-// https://neetcode.io/problems
+// https://neetcode.io/problems/coin-change
 //
-// Approach:
-// TODO
+// You are given an integer array coins representing coins of different
+// denominations and an integer amount. Return the fewest number of coins
+// needed to make up that amount. If not possible, return -1.
 //
-// Time:  O(?)
-// Space: O(?)
+// Recommended Time:  O(amount * n)
+// Recommended Space: O(amount)
 
-func coinchangeSolution() {
+func coinChange(coins []int, amount int) int {
 	// TODO: implement
+	return 0
 }

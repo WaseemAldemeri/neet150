@@ -1,14 +1,15 @@
 package twosum
 
 // Two Sum [Easy]
-// https://neetcode.io/problems
+// https://neetcode.io/problems/two-integer-sum
 //
-// Approach:
-// TODO
+// Given an array of integers nums and an integer target, return the
+// indices i and j such that nums[i] + nums[j] == target and i != j.
 //
-// Time:  O(?)
-// Space: O(?)
+// Recommended Time:  O(n)
+// Recommended Space: O(n)
 
-func twosumSolution() {
+func twoSum(nums []int, target int) []int {
 	// TODO: implement
+	return nil
 }

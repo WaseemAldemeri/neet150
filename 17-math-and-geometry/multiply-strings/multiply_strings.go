@@ -1,14 +1,17 @@
 package multiplystrings
 
 // Multiply Strings [Medium]
-// https://neetcode.io/problems
+// https://neetcode.io/problems/multiply-strings
 //
-// Approach:
-// TODO
+// Given two non-negative integers num1 and num2 represented as strings,
+// return the product of num1 and num2, also represented as a string.
+// You must not use any built-in BigInteger library or convert the inputs
+// to integer directly.
 //
-// Time:  O(?)
-// Space: O(?)
+// Recommended Time:  O(m * n)
+// Recommended Space: O(m + n)
 
-func multiplystringsSolution() {
+func multiply(num1 string, num2 string) string {
 	// TODO: implement
+	return ""
 }

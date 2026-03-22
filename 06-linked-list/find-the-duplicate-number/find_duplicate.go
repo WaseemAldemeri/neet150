@@ -1,14 +1,17 @@
 package findduplicate
 
 // Find the Duplicate Number [Medium]
-// https://neetcode.io/problems
+// https://neetcode.io/problems/find-duplicate-integer
 //
-// Approach:
-// TODO
+// Given an array of integers nums containing n + 1 integers where each
+// integer is in the range [1, n] inclusive, there is only one repeated
+// number. Return this repeated number. You must solve it without modifying
+// the array and using only constant extra space.
 //
-// Time:  O(?)
-// Space: O(?)
+// Recommended Time:  O(n)
+// Recommended Space: O(1)
 
-func findduplicateSolution() {
+func findDuplicate(nums []int) int {
 	// TODO: implement
+	return 0
 }

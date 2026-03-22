@@ -1,14 +1,15 @@
 package validanagram
 
 // Valid Anagram [Easy]
-// https://neetcode.io/problems
+// https://neetcode.io/problems/is-anagram
 //
-// Approach:
-// TODO
+// Given two strings s and t, return true if the two strings are
+// anagrams of each other, otherwise return false.
 //
-// Time:  O(?)
-// Space: O(?)
+// Recommended Time:  O(n)
+// Recommended Space: O(1)
 
-func validanagramSolution() {
+func isAnagram(s string, t string) bool {
 	// TODO: implement
+	return false
 }

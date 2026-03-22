@@ -1,14 +1,16 @@
 package laststone
 
 // Last Stone Weight [Easy]
-// https://neetcode.io/problems
+// https://neetcode.io/problems/last-stone-weight
 //
-// Approach:
-// TODO
+// You are given an array of integers stones where stones[i] is the weight
+// of the ith stone. On each turn, choose the two heaviest stones and smash
+// them. Return the weight of the last remaining stone, or 0 if there are none.
 //
-// Time:  O(?)
-// Space: O(?)
+// Recommended Time:  O(n log n)
+// Recommended Space: O(n)
 
-func laststoneSolution() {
+func lastStoneWeight(stones []int) int {
 	// TODO: implement
+	return 0
 }

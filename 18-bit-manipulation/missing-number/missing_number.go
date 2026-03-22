@@ -1,14 +1,15 @@
 package missingnumber
 
 // Missing Number [Easy]
-// https://neetcode.io/problems
+// https://neetcode.io/problems/missing-number
 //
-// Approach:
-// TODO
+// Given an array nums containing n distinct numbers in the range [0, n],
+// return the only number in the range that is missing from the array.
 //
-// Time:  O(?)
-// Space: O(?)
+// Recommended Time:  O(n)
+// Recommended Space: O(1)
 
-func missingnumberSolution() {
+func missingNumber(nums []int) int {
 	// TODO: implement
+	return 0
 }

@@ -1,14 +1,16 @@
 package wordsearch
 
 // Word Search [Medium]
-// https://neetcode.io/problems
+// https://neetcode.io/problems/search-for-word
 //
-// Approach:
-// TODO
+// Given an m x n grid of characters board and a string word, return true
+// if word exists in the grid. The word can be constructed from letters of
+// sequentially adjacent cells (horizontal or vertical).
 //
-// Time:  O(?)
-// Space: O(?)
+// Recommended Time:  O(m * n * 4^L) where L is word length
+// Recommended Space: O(L)
 
-func wordsearchSolution() {
+func exist(board [][]byte, word string) bool {
 	// TODO: implement
+	return false
 }

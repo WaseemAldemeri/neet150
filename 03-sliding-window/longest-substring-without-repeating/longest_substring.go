@@ -1,14 +1,15 @@
 package longestsubstring
 
 // Longest Substring Without Repeating Characters [Medium]
-// https://neetcode.io/problems
+// https://neetcode.io/problems/longest-substring-without-duplicates
 //
-// Approach:
-// TODO
+// Given a string s, find the length of the longest substring without
+// duplicate characters.
 //
-// Time:  O(?)
-// Space: O(?)
+// Recommended Time:  O(n)
+// Recommended Space: O(n)
 
-func longestsubstringSolution() {
+func lengthOfLongestSubstring(s string) int {
 	// TODO: implement
+	return 0
 }

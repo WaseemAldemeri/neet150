@@ -1,14 +1,15 @@
 package topkfrequent
 
 // Top K Frequent Elements [Medium]
-// https://neetcode.io/problems
+// https://neetcode.io/problems/top-k-elements-in-list
 //
-// Approach:
-// TODO
+// Given an integer array nums and an integer k, return the k most
+// frequent elements within the array. The answer is guaranteed to be unique.
 //
-// Time:  O(?)
-// Space: O(?)
+// Recommended Time:  O(n)
+// Recommended Space: O(n)
 
-func topkfrequentSolution() {
+func topKFrequent(nums []int, k int) []int {
 	// TODO: implement
+	return nil
 }

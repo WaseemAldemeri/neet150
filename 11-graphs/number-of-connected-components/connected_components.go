@@ -1,14 +1,15 @@
 package connectedcomponents
 
-// Number of Connected Components in an Undirected Graph [Medium]
-// https://neetcode.io/problems
+// Number of Connected Components [Medium]
+// https://neetcode.io/problems/count-connected-components
 //
-// Approach:
-// TODO
+// Given n nodes labeled from 0 to n-1 and a list of undirected edges,
+// return the number of connected components in the graph.
 //
-// Time:  O(?)
-// Space: O(?)
+// Recommended Time:  O(V + E)
+// Recommended Space: O(V + E)
 
-func connectedcomponentsSolution() {
+func countComponents(n int, edges [][]int) int {
 	// TODO: implement
+	return 0
 }

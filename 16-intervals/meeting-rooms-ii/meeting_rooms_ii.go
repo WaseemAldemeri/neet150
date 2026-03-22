@@ -1,14 +1,16 @@
 package meetingroomsii
 
 // Meeting Rooms II [Medium]
-// https://neetcode.io/problems
+// https://neetcode.io/problems/meeting-schedule-ii
 //
-// Approach:
-// TODO
+// Given an array of meeting time intervals where intervals[i] =
+// [starti, endi], return the minimum number of conference rooms
+// required.
 //
-// Time:  O(?)
-// Space: O(?)
+// Recommended Time:  O(n log n)
+// Recommended Space: O(n)
 
-func meetingroomsiiSolution() {
+func minMeetingRooms(intervals [][]int) int {
 	// TODO: implement
+	return 0
 }

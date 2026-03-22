@@ -1,14 +1,16 @@
 package nqueens
 
 // N-Queens [Hard]
-// https://neetcode.io/problems
+// https://neetcode.io/problems/n-queens
 //
-// Approach:
-// TODO
+// The n-queens puzzle is the problem of placing n queens on an n x n
+// chessboard such that no two queens attack each other. Given an integer
+// n, return all distinct solutions to the n-queens puzzle.
 //
-// Time:  O(?)
-// Space: O(?)
+// Recommended Time:  O(n!)
+// Recommended Space: O(n^2)
 
-func nqueensSolution() {
+func solveNQueens(n int) [][]string {
 	// TODO: implement
+	return nil
 }

@@ -1,14 +1,16 @@
 package maxproduct
 
 // Maximum Product Subarray [Medium]
-// https://neetcode.io/problems
+// https://neetcode.io/problems/maximum-product-subarray
 //
-// Approach:
-// TODO
+// Given an integer array nums, find a subarray that has the largest
+// product, and return the product. A subarray is a contiguous non-empty
+// sequence of elements.
 //
-// Time:  O(?)
-// Space: O(?)
+// Recommended Time:  O(n)
+// Recommended Space: O(1)
 
-func maxproductSolution() {
+func maxProduct(nums []int) int {
 	// TODO: implement
+	return 0
 }

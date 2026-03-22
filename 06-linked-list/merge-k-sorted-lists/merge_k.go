@@ -1,14 +1,21 @@
 package mergek
 
 // Merge k Sorted Lists [Hard]
-// https://neetcode.io/problems
+// https://neetcode.io/problems/merge-k-sorted-linked-lists
 //
-// Approach:
-// TODO
+// You are given an array of k linked lists, each sorted in ascending
+// order. Merge all the linked lists into one sorted linked list and
+// return it.
 //
-// Time:  O(?)
-// Space: O(?)
+// Recommended Time:  O(n * log k)
+// Recommended Space: O(k)
 
-func mergekSolution() {
+type ListNode struct {
+	Val  int
+	Next *ListNode
+}
+
+func mergeKLists(lists []*ListNode) *ListNode {
 	// TODO: implement
+	return nil
 }

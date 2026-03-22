@@ -1,14 +1,16 @@
 package subsets
 
 // Subsets [Medium]
-// https://neetcode.io/problems
+// https://neetcode.io/problems/subsets
 //
-// Approach:
-// TODO
+// Given an integer array nums of unique elements, return all possible
+// subsets (the power set). The solution set must not contain duplicate
+// subsets. Return the solution in any order.
 //
-// Time:  O(?)
-// Space: O(?)
+// Recommended Time:  O(n * 2^n)
+// Recommended Space: O(n)
 
-func subsetsSolution() {
+func subsets(nums []int) [][]int {
 	// TODO: implement
+	return nil
 }

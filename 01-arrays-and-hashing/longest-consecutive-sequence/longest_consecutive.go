@@ -1,14 +1,16 @@
 package longestconsecutive
 
 // Longest Consecutive Sequence [Medium]
-// https://neetcode.io/problems
+// https://neetcode.io/problems/longest-consecutive-sequence
 //
-// Approach:
-// TODO
+// Given an array of integers nums, return the length of the longest
+// consecutive sequence of elements that can be formed. The algorithm
+// must run in O(n) time.
 //
-// Time:  O(?)
-// Space: O(?)
+// Recommended Time:  O(n)
+// Recommended Space: O(n)
 
-func longestconsecutiveSolution() {
+func longestConsecutive(nums []int) int {
 	// TODO: implement
+	return 0
 }

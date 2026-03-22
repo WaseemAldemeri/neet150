@@ -1,14 +1,16 @@
 package houserobberii
 
 // House Robber II [Medium]
-// https://neetcode.io/problems
+// https://neetcode.io/problems/house-robber-ii
 //
-// Approach:
-// TODO
+// Same as House Robber, but all houses are arranged in a circle, meaning
+// the first house is the neighbor of the last one. Return the maximum
+// amount you can rob without alerting police.
 //
-// Time:  O(?)
-// Space: O(?)
+// Recommended Time:  O(n)
+// Recommended Space: O(1)
 
-func houserobberiiSolution() {
+func rob(nums []int) int {
 	// TODO: implement
+	return 0
 }

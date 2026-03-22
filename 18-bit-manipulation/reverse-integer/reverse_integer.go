@@ -1,14 +1,16 @@
 package reverseinteger
 
 // Reverse Integer [Medium]
-// https://neetcode.io/problems
+// https://neetcode.io/problems/reverse-integer
 //
-// Approach:
-// TODO
+// Given a signed 32-bit integer x, return x with its digits reversed.
+// If reversing x causes the value to go outside the signed 32-bit
+// integer range [-2^31, 2^31 - 1], then return 0.
 //
-// Time:  O(?)
-// Space: O(?)
+// Recommended Time:  O(log x)
+// Recommended Space: O(1)
 
-func reverseintegerSolution() {
+func reverse(x int) int {
 	// TODO: implement
+	return 0
 }

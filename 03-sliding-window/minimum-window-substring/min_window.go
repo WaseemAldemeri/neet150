@@ -1,14 +1,16 @@
 package minwindow
 
 // Minimum Window Substring [Hard]
-// https://neetcode.io/problems
+// https://neetcode.io/problems/minimum-window-with-characters
 //
-// Approach:
-// TODO
+// Given two strings s and t, return the shortest substring of s such that
+// every character in t, including duplicates, is present in the substring.
+// If no such substring exists, return an empty string.
 //
-// Time:  O(?)
-// Space: O(?)
+// Recommended Time:  O(n)
+// Recommended Space: O(n)
 
-func minwindowSolution() {
+func minWindow(s string, t string) string {
 	// TODO: implement
+	return ""
 }

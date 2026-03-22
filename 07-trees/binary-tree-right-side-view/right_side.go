@@ -1,14 +1,22 @@
 package rightside
 
 // Binary Tree Right Side View [Medium]
-// https://neetcode.io/problems
+// https://neetcode.io/problems/binary-tree-right-side-view
 //
-// Approach:
-// TODO
+// Given the root of a binary tree, imagine yourself standing on the right
+// side of it. Return the values of the nodes you can see ordered from top
+// to bottom.
 //
-// Time:  O(?)
-// Space: O(?)
+// Recommended Time:  O(n)
+// Recommended Space: O(n)
 
-func rightsideSolution() {
+type TreeNode struct {
+	Val   int
+	Left  *TreeNode
+	Right *TreeNode
+}
+
+func rightSideView(root *TreeNode) []int {
 	// TODO: implement
+	return nil
 }

@@ -1,14 +1,15 @@
 package lis
 
 // Longest Increasing Subsequence [Medium]
-// https://neetcode.io/problems
+// https://neetcode.io/problems/longest-increasing-subsequence
 //
-// Approach:
-// TODO
+// Given an integer array nums, return the length of the longest strictly
+// increasing subsequence.
 //
-// Time:  O(?)
-// Space: O(?)
+// Recommended Time:  O(n^2) or O(n log n) with binary search
+// Recommended Space: O(n)
 
-func lisSolution() {
+func lengthOfLIS(nums []int) int {
 	// TODO: implement
+	return 0
 }

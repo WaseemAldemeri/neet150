@@ -1,14 +1,14 @@
 package setzeroes
 
 // Set Matrix Zeroes [Medium]
-// https://neetcode.io/problems
+// https://neetcode.io/problems/set-zeroes-in-matrix
 //
-// Approach:
-// TODO
+// Given an m x n integer matrix, if an element is 0, set its entire
+// row and column to 0's. You must do it in place.
 //
-// Time:  O(?)
-// Space: O(?)
+// Recommended Time:  O(m * n)
+// Recommended Space: O(1)
 
-func setzeroesSolution() {
+func setZeroes(matrix [][]int) {
 	// TODO: implement
 }
